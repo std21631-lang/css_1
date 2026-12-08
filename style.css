@@ -1,0 +1,55 @@
+body {
+    font-family: "Mali", "Sriracha", cursive;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+    background-color: rgb(18, 10, 32);
+    color: rgb(240, 230, 255);
+    margin: 20px;
+}
+.name {
+    font-size: 16px;
+    font-weight: 300;
+    color: rgb(210, 175, 255);
+}
+#name {
+    font-size: 32px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+.layout-main {
+    display: grid;
+    gap: 16px;
+    align-items: start;
+    max-width: 1000px;
+    text-align: left;
+}
+.profile-img {
+    width: 360px;
+    height: 360px;
+    border-radius: 30px;
+    border: solid rgb(180, 120, 255) 4px;
+}
+.cards-grid {
+    display: grid;
+    gap: 16px;
+}
+.box-1 {
+    background-color: rgb(35, 18, 62);
+    color: rgb(240, 230, 255);
+    border: solid rgb(160, 85, 245) 1px;
+    border-radius: 16px;
+    padding: 16px;
+}
+.box-2 {
+    background-color: rgb(65, 25, 115);
+    color: rgb(255, 255, 255);
+    border: solid rgb(195, 140, 255) 3px;
+    border-radius: 16px;
+    padding: 16px;
+    font-weight: bold;
+}
+h2 {
+    font-size: 20px;
+    color: rgb(235, 215, 255);
+}
